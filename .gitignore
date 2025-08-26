@@ -146,3 +146,8 @@ dmypy.json
 .pyre/
 /checkpoints/
 /data/
+
+#mac stuff + vscode
+*DS_Store
+vs_code
+.history
